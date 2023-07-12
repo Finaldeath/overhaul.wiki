@@ -1,0 +1,1 @@
+The main wiki content for the NWN Overhaul Project is located on the NWN wiki: https://nwn.wiki/display/NWNOP/Neverwinter+Nights+Overhaul+Project
